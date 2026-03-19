@@ -4,7 +4,7 @@
   "description": "我的第一个MCP服务器",
   "main": "dist/index.js",
   "bin": {
-    "my-first-mcp": "dist/index.js"
+    "my-first-mcp": "bin/cli.js"
   },
   "repository": {
     "type": "git",
